@@ -1,0 +1,2 @@
+This image runs entirely from its boot ramdisk.
+It does not mount userdata, data, system, vendor, or any other block partition.
